@@ -11,7 +11,7 @@ const DADOS = {
     { nome: "Mini Arcade", ano: "2026", resumo: "Página web com alguns jogos clássicos", stack: ["HTML", "CSS", "JavaScript"], link: "https://griguetto.github.io/MiniArcade/" },
     //ignorar por enquanto { nome: "Movimentação de Servidores", ano: "2026", resumo: "Sistema web para solicitar transferências de servidores entre unidades de saúde.", stack: ["HTML", "CSS", "JavaScript"], link: "" },
     { nome: "Afinador WonderChord", ano: "2026", resumo: "Aplicação web feita para pessoas com deficiência visual parcial ou total afinarem o violão. [Em Desenvolvimento]", stack: ["Java", "Spring Boot"], link: "https://github.com/GRiguetto/WonderChord-Afinador.git" },
-    { nome: "AR Ecológico", ano: "2026", resumo: "ERP web com arquitetura multipágina. [Em Desenvolvimento]", stack: ["Java", "Spring Boot", "HTML", "CSS", "JavaScript"], link: "https://github.com/GRiguetto/Ar-Ecologico.git" }
+    { nome: "AR Ecológico", ano: "2026", resumo: "ERP web com arquitetura multipágina.", stack: ["Java", "Spring Boot", "HTML", "CSS", "JavaScript"], link: "https://github.com/GRiguetto/Ar-Ecologico.git" }
   ],
 
   // nível de 1 a 5
